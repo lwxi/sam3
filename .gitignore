@@ -150,4 +150,30 @@ Thumbs.db
 
 # BPE vocabulary files
 *.bpe
+
 *.vocab
+
+
+
+# 忽略权重文件
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+checkpoints/
+
+# 忽略 Python 缓存和系统文件
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.env
+
+# 忽略 Jupyter 缓存和运行结果
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# 忽略数据和输出图片
+examples/*.png
+examples/*.jpg
